@@ -7,10 +7,11 @@ import { CtaSection } from "@/components/CtaSection";
 import { Location } from "@/components/Location";
 import { Footer } from "@/components/Footer";
 import { FloatingActions } from "@/components/FloatingActions";
+import { CartBar } from "@/components/CartBar";
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-background relative selection:bg-primary/20 selection:text-primary">
+    <main className="min-h-screen bg-background relative selection:bg-primary/20 selection:text-primary pb-16">
       <Header />
       <Hero />
       <Menu />
@@ -19,6 +20,7 @@ export default function Home() {
       <CtaSection />
       <Location />
       <Footer />
+      <CartBar />
       <FloatingActions />
     </main>
   );

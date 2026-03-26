@@ -1,6 +1,7 @@
 import { Header } from "@/components/Header";
 import { Hero } from "@/components/Hero";
 import { Trust } from "@/components/Trust";
+import { Menu } from "@/components/Menu";
 import { Features } from "@/components/Features";
 import { CtaSection } from "@/components/CtaSection";
 import { Location } from "@/components/Location";
@@ -13,6 +14,7 @@ export default function Home() {
       <Header />
       <Hero />
       <Trust />
+      <Menu />
       <Features />
       <CtaSection />
       <Location />

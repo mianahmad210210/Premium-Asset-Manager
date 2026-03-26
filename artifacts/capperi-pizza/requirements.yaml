@@ -1,0 +1,13 @@
+packages:
+  "framer-motion": "For smooth scroll reveal animations and premium micro-interactions"
+  "clsx": "For conditional class name joining"
+  "tailwind-merge": "For merging tailwind classes safely"
+
+images:
+  - path: "artifacts/capperi-pizza/public/images/logo.png"
+    description: "Elegant, minimalist pizza restaurant logo graphic, deep red line art on transparent background, no text"
+    aspect_ratio: "1:1"
+
+notes:
+  - This is a static landing page as requested, no backend APIs required.
+  - All calls to action redirect to WhatsApp or tel: links.

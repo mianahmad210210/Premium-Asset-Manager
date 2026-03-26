@@ -1,0 +1,117 @@
+Create a modern, premium, high-converting, mobile-first website for a pizza shop named "Capperi Pizza" located in Faisalabad, Pakistan.
+
+🎯 GOAL:
+Design a visually stunning website focused on generating:
+- WhatsApp orders
+- Phone calls
+- Customer trust
+
+IMPORTANT: Do NOT include menu items yet. Focus only on layout, design, and conversion structure.
+
+---
+
+🎨 DESIGN STYLE:
+- Clean, modern, premium restaurant design
+- Inspired by high-end food brands
+- Minimal but visually rich
+- Background: light beige / off-white
+- Accent colors: deep red (#C62828) + warm yellow (#FFC107)
+- Use soft shadows, rounded corners, elegant spacing
+- Typography: bold modern headings + clean readable text
+- Visuals: use pizza images, food textures, warm tones
+
+---
+
+🧱 WEBSITE STRUCTURE:
+
+1. 🔝 STICKY HEADER
+- Left: Capperi Pizza logo
+- Right:
+  - 📞 "Call Now" button (click-to-call: 0306 6785555)
+  - 🟢 "Order on WhatsApp" button
+
+---
+
+2. 🍕 HERO SECTION
+- Full-width premium pizza background image
+- Dark overlay for readability
+- Headline:
+  "Fresh, Hot Pizza Delivered Fast in Faisalabad 🍕"
+- Subheadline:
+  "Order your favorite pizza from Capperi – ready in minutes!"
+- CTA Buttons:
+  - 📞 Call Now
+  - 🟢 Order on WhatsApp
+
+---
+
+3. ⭐ TRUST SECTION
+- Show:
+  - "Rated 4.4 ⭐ by 30+ happy customers"
+- Add 2–3 short testimonials
+- Add icons:
+  - Fast Delivery
+  - Fresh Ingredients
+  - Affordable Prices
+
+---
+
+4. 🔥 WHY CHOOSE US
+- 3–4 cards:
+  - Fast Delivery (11 AM – 3 AM)
+  - Fresh & Hygienic Food
+  - Affordable Pricing
+  - Local Favorite in Faisalabad
+
+---
+
+5. 📲 ORDER CTA SECTION (BIG FOCUS)
+- Bold section with contrasting background
+- Text:
+  "Ready to Order Your Favorite Pizza?"
+- Buttons:
+  - 🟢 Order on WhatsApp (primary)
+  - 📞 Call Now (secondary)
+
+---
+
+6. 📍 LOCATION SECTION
+- Address:
+  5 G Main Boulevard, W Canal Rd, Faisalabad
+- Show Google Map placeholder
+- Show opening hours:
+  "Open Daily: 11 AM – 3 AM"
+
+---
+
+7. 🔻 FOOTER
+- Logo + short description
+- Phone number (clickable)
+- Quick links (Home, Order, Contact)
+- Social icons (optional)
+
+---
+
+⚙️ FEATURES:
+
+- 📱 Fully mobile responsive (priority)
+- 📞 Sticky "Call Now" button on mobile
+- 🟢 Floating WhatsApp button (bottom right)
+- WhatsApp pre-filled message:
+  "Hi, I want to order from Capperi Pizza"
+- Smooth scrolling & hover effects
+- Fast loading UI
+
+---
+
+🚀 CONVERSION OPTIMIZATION:
+
+- Repeat CTAs across page
+- Make WhatsApp button most visible
+- Use trust signals (rating, testimonials)
+- Keep layout simple and fast
+
+---
+
+🎯 OUTPUT:
+Generate a complete responsive website UI with modern styling, strong visual hierarchy, and conversion-focused layout. Do not include menu items yet.

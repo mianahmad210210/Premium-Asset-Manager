@@ -23,18 +23,33 @@ export function Header() {
       )}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
-        <div className="flex items-center gap-2">
-          <img 
-            src={`${import.meta.env.BASE_URL}images/logo.png`} 
-            alt="Capperi Pizza Logo" 
-            className="w-8 h-8 md:w-10 md:h-10 object-contain"
-          />
-          <span className={cn(
-            "font-serif font-bold text-xl md:text-2xl transition-colors duration-300",
-            scrolled ? "text-primary" : "text-white drop-shadow-md"
+        <div className="flex items-center gap-3">
+          <div className={cn(
+            "relative flex items-center justify-center rounded-full transition-all duration-300",
+            scrolled
+              ? "w-12 h-12 md:w-14 md:h-14 bg-primary shadow-lg shadow-primary/30"
+              : "w-14 h-14 md:w-16 md:h-16 bg-white/15 backdrop-blur-md shadow-xl"
           )}>
-            Capperi Pizza
-          </span>
+            <img 
+              src={`${import.meta.env.BASE_URL}images/logo.png`} 
+              alt="Capperi Pizza Logo" 
+              className="w-8 h-8 md:w-10 md:h-10 object-contain drop-shadow-sm"
+            />
+          </div>
+          <div className="flex flex-col leading-tight">
+            <span className={cn(
+              "font-serif font-extrabold text-2xl md:text-3xl tracking-tight transition-colors duration-300",
+              scrolled ? "text-primary" : "text-white drop-shadow-lg"
+            )}>
+              Capperi
+            </span>
+            <span className={cn(
+              "font-sans font-semibold text-xs md:text-sm uppercase tracking-[0.2em] transition-colors duration-300 -mt-0.5",
+              scrolled ? "text-foreground/60" : "text-secondary drop-shadow-md"
+            )}>
+              Pizza
+            </span>
+          </div>
         </div>
 
         <div className="flex items-center gap-3">

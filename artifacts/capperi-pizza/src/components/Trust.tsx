@@ -21,7 +21,7 @@ const testimonials = [
 
 export function Trust() {
   return (
-    <section className="py-20 bg-background">
+    <section className="py-20 bg-background border-t-4 border-primary">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Rating Header */}
